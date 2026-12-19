@@ -1,5 +1,111 @@
 [
   {
+    "meeting_name": "B\u00fazios 2026",
+    "meeting_date": "2026-11",
+    "papers": [
+      {
+        "number": "P3568",
+        "title": "break label; and continue label;",
+        "url": "https://github.com/cplusplus/papers/issues/2212",
+        "paper_url": "https://wg21.link/p3568",
+        "closed_at": "2026-11-21T12:32:51Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P3861",
+        "title": "Pragmatic approach to standard structural types",
+        "url": "https://github.com/cplusplus/papers/issues/2465",
+        "paper_url": "https://wg21.link/p3861",
+        "closed_at": "2026-11-21T12:34:41Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P2952",
+        "title": "Deduced return types for defaulted operator functions",
+        "url": "https://github.com/cplusplus/papers/issues/1624",
+        "paper_url": "https://wg21.link/p2952",
+        "closed_at": "2026-11-21T12:34:57Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P0085",
+        "title": "Oo... adding a coherent character sequence to begin octal-literals",
+        "url": "https://github.com/cplusplus/papers/issues/2055",
+        "paper_url": "https://wg21.link/p0085",
+        "closed_at": "2026-11-21T12:35:22Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P4466",
+        "title": "Selectively transparent using-declarators  (response to FI-067)",
+        "url": "https://github.com/cplusplus/papers/issues/2943",
+        "paper_url": "https://wg21.link/p4466",
+        "closed_at": "2026-11-21T12:35:32Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P3427",
+        "title": "Hazard Pointer Synchronous Reclamation",
+        "url": "https://github.com/cplusplus/papers/issues/2094",
+        "paper_url": "https://wg21.link/p3427",
+        "closed_at": "2026-11-27T09:20:47Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P3411",
+        "title": "`any_view`",
+        "url": "https://github.com/cplusplus/papers/issues/2082",
+        "paper_url": "https://wg21.link/p3411",
+        "closed_at": "2026-11-27T09:21:21Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P3216",
+        "title": "views::slice",
+        "url": "https://github.com/cplusplus/papers/issues/1865",
+        "paper_url": "https://wg21.link/p3216",
+        "closed_at": "2026-11-27T09:22:21Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P4189",
+        "title": "get()ing the pointer from optional<T&>",
+        "url": "https://github.com/cplusplus/papers/issues/2767",
+        "paper_url": "https://wg21.link/p4189",
+        "closed_at": "2026-11-27T09:23:02Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P3642",
+        "title": "Carry-less product: std::clmul",
+        "url": "https://github.com/cplusplus/papers/issues/2279",
+        "paper_url": "https://wg21.link/p3642",
+        "closed_at": "2026-12-16T20:57:52Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      }
+    ]
+  },
+  {
     "meeting_name": "Brno 2026",
     "meeting_date": "2026-06",
     "papers": [
