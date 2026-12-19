@@ -1,5 +1,9 @@
 {
   "reverted": {
+    "P2447": {
+      "reverted_by": "P4144",
+      "note": "LWG 4520 resolution (Croydon 2026)"
+    },
     "P2786": {
       "reverted_by": "P3920",
       "note": "NB comment resolution (Kona 2025)"
@@ -8,11 +12,25 @@
   "reversions": {
     "P3920": {
       "note": "Reverts P2786 (Trivial Relocatability)"
+    },
+    "P4144": {
+      "note": "Reverts P2447 (std::span over an initializer list)"
     }
   },
   "corrections": {
+    "P3787": "P2248",
+    "P3922": "P1928",
+    "P3978": "P2781",
+    "P3981": ["P0843", "P2927"],
+    "P3982": "P2630",
+    "P4012": "P1928",
+    "P4026": "P1306",
+    "P4052": "P0543",
     "P4136": "P3868",
-    "P4026": "P1306"
+    "P4140": "P2830",
+    "P4151": "P3552",
+    "P4154": "P2300",
+    "P4156": "P2996"
   },
   "defect_reports": {
     "P2243": "C++26 and earlier",
@@ -25,5 +43,24 @@
     "P3899": "C++26 and earlier",
     "P3950": "C++20 and later",
     "P4101": "C++26"
+  },
+  "category_overrides": {
+    "P3031": "Core Defect Report",
+    "P3372": "Standard Library",
+    "P3378": "Standard Library",
+    "P4485": "Standard Library"
+  },
+  "notes": {
+    "P4488": "CWG 3241 and CWG 3242 also applied to C++26 DIS (Motion 1)"
+  },
+  "target_overrides": {
+    "P4451": "C++26",
+    "P4453": "C++26"
+  },
+  "manual_includes": {
+    "P4453": {
+      "issue_number": 2983,
+      "approved_at": "2026-11-21T12:35:00Z"
+    }
   }
 }

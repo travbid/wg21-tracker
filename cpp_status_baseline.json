@@ -14,13 +14,33 @@
         "state": "closed"
       },
       {
+        "number": "P4284",
+        "title": "Addenda to the Undefined Behavior and IFNDR Annexes",
+        "url": "https://github.com/cplusplus/papers/issues/2860",
+        "paper_url": "https://wg21.link/p4284",
+        "closed_at": "2026-11-21T12:33:59Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P4451",
+        "title": "Early Adoption of an Always-Enforced Label",
+        "url": "https://github.com/cplusplus/papers/issues/2950",
+        "paper_url": "https://wg21.link/p4451",
+        "closed_at": "2026-11-21T12:34:25Z",
+        "category": "Core Language",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P3861",
         "title": "Pragmatic approach to standard structural types",
         "url": "https://github.com/cplusplus/papers/issues/2465",
         "paper_url": "https://wg21.link/p3861",
         "closed_at": "2026-11-21T12:34:41Z",
         "category": "Standard Library",
-        "target": "C++29",
+        "target": "C++26",
         "state": "closed"
       },
       {
@@ -29,6 +49,26 @@
         "url": "https://github.com/cplusplus/papers/issues/1624",
         "paper_url": "https://wg21.link/p2952",
         "closed_at": "2026-11-21T12:34:57Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P4453",
+        "title": "Memory allocation with senders/receivers; a response to IE-133",
+        "url": "https://github.com/cplusplus/papers/issues/2983",
+        "paper_url": "https://wg21.link/p4453",
+        "closed_at": "2026-11-21T12:35:00Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "open"
+      },
+      {
+        "number": "P4176",
+        "title": "Grammar non-terminals for postfix-expressions",
+        "url": "https://github.com/cplusplus/papers/issues/2739",
+        "paper_url": "https://wg21.link/p4176",
+        "closed_at": "2026-11-21T12:35:08Z",
         "category": "Core Language",
         "target": "C++29",
         "state": "closed"
@@ -50,7 +90,7 @@
         "paper_url": "https://wg21.link/p4466",
         "closed_at": "2026-11-21T12:35:32Z",
         "category": "Core Language",
-        "target": "C++29",
+        "target": "C++26",
         "state": "closed"
       },
       {
@@ -69,6 +109,16 @@
         "url": "https://github.com/cplusplus/papers/issues/2082",
         "paper_url": "https://wg21.link/p3411",
         "closed_at": "2026-11-27T09:21:21Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P4354",
+        "title": "No More transform_sender Workarounds",
+        "url": "https://github.com/cplusplus/papers/issues/2891",
+        "paper_url": "https://wg21.link/p4354",
+        "closed_at": "2026-11-27T09:21:51Z",
         "category": "Standard Library",
         "target": "C++29",
         "state": "closed"
@@ -102,6 +152,27 @@
         "category": "Standard Library",
         "target": "C++29",
         "state": "closed"
+      },
+      {
+        "number": "P4485",
+        "title": "C++ Standard Library Ready Issues to be moved in Buzios, Nov. 2026",
+        "url": "https://github.com/cplusplus/papers/issues/2992",
+        "paper_url": "https://wg21.link/p4485",
+        "closed_at": "2026-12-16T21:00:46Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P4488",
+        "title": "Core Language Working Group \"ready\" Issues for the November, 2026 meeting",
+        "url": "https://github.com/cplusplus/papers/issues/2994",
+        "paper_url": "https://wg21.link/p4488",
+        "closed_at": "2026-12-16T21:31:19Z",
+        "category": "Core Language",
+        "target": "C++29",
+        "state": "closed",
+        "note": "CWG 3241 and CWG 3242 also applied to C++26 DIS (Motion 1)"
       }
     ]
   },
@@ -330,10 +401,30 @@
         "state": "closed"
       },
       {
+        "number": "P3692",
+        "title": "How to Avoid OOTA Without Really Trying",
+        "url": "https://github.com/cplusplus/papers/issues/2322",
+        "paper_url": "https://wg21.link/p3692",
+        "closed_at": "2026-06-13T19:04:51Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
         "number": "P3772",
         "title": "std::simd overloads for bit permutations",
         "url": "https://github.com/cplusplus/papers/issues/2387",
         "paper_url": "https://wg21.link/p3772",
+        "closed_at": "2026-06-13T19:04:52Z",
+        "category": "Standard Library",
+        "target": "C++29",
+        "state": "closed"
+      },
+      {
+        "number": "P3785",
+        "title": "Library Wording Changes for Defaulted Postfix Increment and Decrement Operators",
+        "url": "https://github.com/cplusplus/papers/issues/2393",
+        "paper_url": "https://wg21.link/p3785",
         "closed_at": "2026-06-13T19:04:52Z",
         "category": "Standard Library",
         "target": "C++29",
@@ -590,6 +681,18 @@
         "state": "closed"
       },
       {
+        "number": "P3787",
+        "title": "Adjoints to \"Enabling list-initialization for algorithms\" uninitialized_fill",
+        "url": "https://github.com/cplusplus/papers/issues/2394",
+        "paper_url": "https://wg21.link/p3787",
+        "closed_at": "2026-04-01T21:22:07Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P2248"
+      },
+      {
         "number": "P3941",
         "title": "Scheduler Affinity",
         "url": "https://github.com/cplusplus/papers/issues/2594",
@@ -608,6 +711,30 @@
         "category": "Standard Library",
         "target": "C++26",
         "state": "closed"
+      },
+      {
+        "number": "P3978",
+        "title": "constant_wrapper should unwrap on call and subscript",
+        "url": "https://github.com/cplusplus/papers/issues/2632",
+        "paper_url": "https://wg21.link/p3978",
+        "closed_at": "2026-04-21T15:31:58Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P2781"
+      },
+      {
+        "number": "P4156",
+        "title": "Rename meta::has_ellipsis_parameter to meta::is_vararg_function",
+        "url": "https://github.com/cplusplus/papers/issues/2728",
+        "paper_url": "https://wg21.link/p4156",
+        "closed_at": "2026-04-21T15:34:20Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P2996"
       },
       {
         "number": "P3953",
@@ -640,6 +767,40 @@
         "state": "closed"
       },
       {
+        "number": "P4160",
+        "title": "Core Language Working Group \"ready\" Issues for the March, 2026 meeting",
+        "url": "https://github.com/cplusplus/papers/issues/2732",
+        "paper_url": "https://wg21.link/p4160",
+        "closed_at": "2026-04-22T21:55:25Z",
+        "category": "Core Language",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P4154",
+        "title": "Renaming various execution things",
+        "url": "https://github.com/cplusplus/papers/issues/2727",
+        "paper_url": "https://wg21.link/p4154",
+        "closed_at": "2026-04-22T21:55:35Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P2300"
+      },
+      {
+        "number": "P4151",
+        "title": "Rename affine_on",
+        "url": "https://github.com/cplusplus/papers/issues/2726",
+        "paper_url": "https://wg21.link/p4151",
+        "closed_at": "2026-04-22T21:55:42Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P3552"
+      },
+      {
         "number": "P3986",
         "title": "A Wording Strategy for Inlinable Receivers",
         "url": "https://github.com/cplusplus/papers/issues/2688",
@@ -650,6 +811,84 @@
         "state": "closed"
       },
       {
+        "number": "P4037",
+        "title": "Supporting signed char and unsigned char in random number generation",
+        "url": "https://github.com/cplusplus/papers/issues/2695",
+        "paper_url": "https://wg21.link/p4037",
+        "closed_at": "2026-04-22T21:56:36Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P4052",
+        "title": "Renaming saturation arithmetic functions",
+        "url": "https://github.com/cplusplus/papers/issues/2700",
+        "paper_url": "https://wg21.link/p4052",
+        "closed_at": "2026-04-22T21:56:37Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P0543"
+      },
+      {
+        "number": "P4145",
+        "title": "C++ Standard Library Ready Issues to be moved in Croydon, Mar. 2026",
+        "url": "https://github.com/cplusplus/papers/issues/2722",
+        "paper_url": "https://wg21.link/p4145",
+        "closed_at": "2026-04-22T21:56:37Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P4146",
+        "title": "C++ Standard Library Immediate Issues to be moved in Croydon, Mar. 2026",
+        "url": "https://github.com/cplusplus/papers/issues/2723",
+        "paper_url": "https://wg21.link/p4146",
+        "closed_at": "2026-04-22T21:56:38Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P3981",
+        "title": "Better return types in std::inplace_vector and std::exception_ptr_cast",
+        "url": "https://github.com/cplusplus/papers/issues/2634",
+        "paper_url": "https://wg21.link/p3981",
+        "closed_at": "2026-04-22T21:57:31Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P0843, P2927"
+      },
+      {
+        "number": "P3982",
+        "title": "Split strided_slice into extent_slice and range_slice for C++26",
+        "url": "https://github.com/cplusplus/papers/issues/2635",
+        "paper_url": "https://wg21.link/p3982",
+        "closed_at": "2026-04-22T21:57:32Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P2630"
+      },
+      {
+        "number": "P4012",
+        "title": "value-preserving consteval broadcast to simd::vec",
+        "url": "https://github.com/cplusplus/papers/issues/2648",
+        "paper_url": "https://wg21.link/p4012",
+        "closed_at": "2026-04-22T21:57:32Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P1928"
+      },
+      {
         "number": "P4022",
         "title": "Remove try_append_range from inplace_vector for now",
         "url": "https://github.com/cplusplus/papers/issues/2655",
@@ -658,6 +897,30 @@
         "category": "Standard Library",
         "target": "C++26",
         "state": "closed"
+      },
+      {
+        "number": "P4140",
+        "title": "Proposed resolution for US70-126: allow incomplete types in type_order",
+        "url": "https://github.com/cplusplus/papers/issues/2719",
+        "paper_url": "https://wg21.link/p4140",
+        "closed_at": "2026-04-22T21:57:34Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P2830"
+      },
+      {
+        "number": "P4144",
+        "title": "Remove span's initializer_list constructor for C++26",
+        "url": "https://github.com/cplusplus/papers/issues/2721",
+        "paper_url": "https://wg21.link/p4144",
+        "closed_at": "2026-04-22T21:57:34Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "reversion",
+        "note": "Reverts P2447 (std::span over an initializer list)"
       },
       {
         "number": "P3748",
@@ -749,6 +1012,16 @@
         "state": "closed"
       },
       {
+        "number": "P3914",
+        "title": "Assorted NB comment resolutions for Kona 2025",
+        "url": "https://github.com/cplusplus/papers/issues/2576",
+        "paper_url": "https://wg21.link/p3914",
+        "closed_at": "2025-12-16T07:15:10Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P3836",
         "title": "Make optional<T> trivially copyable (NB comment US 134-215)",
         "url": "https://github.com/cplusplus/papers/issues/2441",
@@ -789,6 +1062,16 @@
         "state": "closed"
       },
       {
+        "number": "P3921",
+        "title": "Core Language Working Group 'ready' Issues for the November, 2025 meeting",
+        "url": "https://github.com/cplusplus/papers/issues/2580",
+        "paper_url": "https://wg21.link/p3921",
+        "closed_at": "2025-12-16T07:25:40Z",
+        "category": "Core Language",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P3878",
         "title": "Standard library hardening should not use the 'observe' semantic",
         "url": "https://github.com/cplusplus/papers/issues/2532",
@@ -797,6 +1080,28 @@
         "category": "Core Language",
         "target": "C++26",
         "state": "closed"
+      },
+      {
+        "number": "P3913",
+        "title": "Optimize for std::optional in range adaptors",
+        "url": "https://github.com/cplusplus/papers/issues/2575",
+        "paper_url": "https://wg21.link/p3913",
+        "closed_at": "2025-12-16T07:41:16Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P3922",
+        "title": "Missing deduction guide from simd::mask to simd::vec",
+        "url": "https://github.com/cplusplus/papers/issues/2581",
+        "paper_url": "https://wg21.link/p3922",
+        "closed_at": "2025-12-16T22:55:40Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed",
+        "status": "correction",
+        "note": "Corrects P1928"
       },
       {
         "number": "P3016",
@@ -824,6 +1129,16 @@
         "target": "C++26",
         "state": "closed",
         "note": "Corrected by P4026"
+      },
+      {
+        "number": "P2843",
+        "title": "Preprocessing is never undefined",
+        "url": "https://github.com/cplusplus/papers/issues/1548",
+        "paper_url": "https://wg21.link/p2843",
+        "closed_at": "2025-06-21T06:47:54Z",
+        "category": "Core Language",
+        "target": "C++26",
+        "state": "closed"
       },
       {
         "number": "P3293",
@@ -1083,7 +1398,8 @@
         "closed_at": "2025-06-21T07:41:49Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P3981"
       },
       {
         "number": "P2830",
@@ -1093,7 +1409,8 @@
         "closed_at": "2025-06-21T07:42:13Z",
         "category": "Core Language",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P4140"
       },
       {
         "number": "P3503",
@@ -1163,7 +1480,8 @@
         "closed_at": "2025-06-21T07:48:50Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P3978"
       },
       {
         "number": "P3697",
@@ -1186,6 +1504,16 @@
         "state": "closed"
       },
       {
+        "number": "CWG2843",
+        "title": "Undated reference to Unicode makes C++ a moving target",
+        "url": "https://github.com/cplusplus/papers/issues/1736",
+        "paper_url": "https://wg21.link/cwg2843",
+        "closed_at": "2025-06-21T07:54:17Z",
+        "category": "Core Defect Report",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P3552",
         "title": "Add a Coroutine Task Type",
         "url": "https://github.com/cplusplus/papers/issues/2200",
@@ -1193,7 +1521,8 @@
         "closed_at": "2025-06-21T08:14:48Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P4151"
       },
       {
         "number": "P1317",
@@ -1211,6 +1540,17 @@
         "url": "https://github.com/cplusplus/papers/issues/1668",
         "paper_url": "https://wg21.link/p2996",
         "closed_at": "2025-07-25T16:42:39Z",
+        "category": "Core Language",
+        "target": "C++26",
+        "state": "closed",
+        "note": "Corrected by P4156"
+      },
+      {
+        "number": "P3752",
+        "title": "Core Language Working Group 'ready' Issues for the June, 2025 meeting",
+        "url": "https://github.com/cplusplus/papers/issues/2377",
+        "paper_url": "https://wg21.link/p3752",
+        "closed_at": "2025-07-25T16:57:56Z",
         "category": "Core Language",
         "target": "C++26",
         "state": "closed"
@@ -1320,6 +1660,26 @@
         "url": "https://github.com/cplusplus/papers/issues/2067",
         "paper_url": "https://wg21.link/p3349",
         "closed_at": "2025-02-15T09:04:17Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P3372",
+        "title": "constexpr containers and adapters",
+        "url": "https://github.com/cplusplus/papers/issues/2029",
+        "paper_url": "https://wg21.link/p3372",
+        "closed_at": "2025-02-15T09:04:54Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P3378",
+        "title": "constexpr exception types",
+        "url": "https://github.com/cplusplus/papers/issues/2071",
+        "paper_url": "https://wg21.link/p3378",
+        "closed_at": "2025-02-15T09:05:10Z",
         "category": "Standard Library",
         "target": "C++26",
         "state": "closed"
@@ -1668,7 +2028,8 @@
         "closed_at": "2024-11-23T09:23:05Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P3922, P4012"
       },
       {
         "number": "P3325",
@@ -1704,7 +2065,8 @@
         "closed_at": "2024-07-04T15:33:20Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P4154"
       },
       {
         "number": "P2997",
@@ -1764,7 +2126,8 @@
         "closed_at": "2024-07-04T15:46:07Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P3981"
       },
       {
         "number": "P2968",
@@ -1827,6 +2190,36 @@
         "state": "closed"
       },
       {
+        "number": "CWG2819",
+        "title": "Cast from null pointer value in a constant expression",
+        "url": "https://github.com/cplusplus/papers/issues/1698",
+        "paper_url": "https://wg21.link/cwg2819",
+        "closed_at": "2024-07-15T18:43:20Z",
+        "category": "Core Defect Report",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "CWG2836",
+        "title": "Conversion rank of long double and extended floating-point types",
+        "url": "https://github.com/cplusplus/papers/issues/1699",
+        "paper_url": "https://wg21.link/cwg2836",
+        "closed_at": "2024-07-15T18:43:30Z",
+        "category": "Core Defect Report",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "P3031",
+        "title": "Resolve CWG2561: conversion function for lambda with explicit object parameter",
+        "url": "https://github.com/cplusplus/papers/issues/1711",
+        "paper_url": "https://wg21.link/p3031",
+        "closed_at": "2024-07-15T18:43:45Z",
+        "category": "Core Defect Report",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P3175",
         "title": "Reconsidering the `std::execution::on` algorithm",
         "url": "https://github.com/cplusplus/papers/issues/1838",
@@ -1837,12 +2230,32 @@
         "state": "closed"
       },
       {
+        "number": "P3345",
+        "title": "Core Language Working Group \"ready\" Issues for the June, 2024 meeting",
+        "url": "https://github.com/cplusplus/papers/issues/2008",
+        "paper_url": "https://wg21.link/p3345",
+        "closed_at": "2024-07-17T08:51:25Z",
+        "category": "Core Language",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P3341",
         "title": "C++ Standard Library Ready Issues to be moved in St Louis, Jun. 2024",
         "url": "https://github.com/cplusplus/papers/issues/2004",
         "paper_url": "https://wg21.link/p3341",
         "closed_at": "2024-07-17T09:18:59Z",
         "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "CWG2588",
+        "title": "friend declarations and module linkage",
+        "url": "https://github.com/cplusplus/papers/issues/1253",
+        "paper_url": "https://wg21.link/cwg2588",
+        "closed_at": "2024-07-17T11:20:29Z",
+        "category": "Core Defect Report",
         "target": "C++26",
         "state": "closed"
       },
@@ -2050,7 +2463,8 @@
         "closed_at": "2024-03-23T00:42:54Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P3787"
       },
       {
         "number": "P2810",
@@ -2166,7 +2580,8 @@
         "closed_at": "2023-12-17T15:41:27Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "note": "Corrected by P4052"
       },
       {
         "number": "P2407",
@@ -2219,6 +2634,16 @@
         "state": "closed"
       },
       {
+        "number": "P0952",
+        "title": "A new specification for std::generate_canonical",
+        "url": "https://github.com/cplusplus/papers/issues/574",
+        "paper_url": "https://wg21.link/p0952",
+        "closed_at": "2023-12-17T15:44:06Z",
+        "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
         "number": "P2447",
         "title": "std::span over an initializer list",
         "url": "https://github.com/cplusplus/papers/issues/1118",
@@ -2226,7 +2651,10 @@
         "closed_at": "2023-12-17T15:44:27Z",
         "category": "Standard Library",
         "target": "C++26",
-        "state": "closed"
+        "state": "closed",
+        "status": "reverted",
+        "reverted_by": "P4144",
+        "note": "LWG 4520 resolution (Croydon 2026)"
       },
       {
         "number": "P2821",
@@ -2672,6 +3100,17 @@
         "closed_at": "2023-06-17T06:45:59Z",
         "category": "Standard Library",
         "target": "C++26",
+        "state": "closed",
+        "note": "Corrected by P3982"
+      },
+      {
+        "number": "CWG2697",
+        "title": "Deduction guides using abbreviated function syntax",
+        "url": "https://github.com/cplusplus/papers/issues/1465",
+        "paper_url": "https://wg21.link/cwg2697",
+        "closed_at": "2023-06-17T06:46:00Z",
+        "category": "Core Defect Report",
+        "target": "C++26",
         "state": "closed"
       },
       {
@@ -2681,6 +3120,16 @@
         "paper_url": "https://wg21.link/p2714",
         "closed_at": "2023-06-17T06:46:00Z",
         "category": "Standard Library",
+        "target": "C++26",
+        "state": "closed"
+      },
+      {
+        "number": "CWG2698",
+        "title": "Using extended integer types with z suffix",
+        "url": "https://github.com/cplusplus/papers/issues/1467",
+        "paper_url": "https://wg21.link/cwg2698",
+        "closed_at": "2023-06-17T06:46:01Z",
+        "category": "Core Defect Report",
         "target": "C++26",
         "state": "closed"
       },
